@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="only light">
+  <title>Panel de Personal | Terry &amp; Jim</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .panel {
+      min-height: calc(100vh - 180px);
+      display: grid;
+      place-items: center;
+      padding: 3rem 1.5rem;
+      background: var(--rojo-tenue);
+    }
+    .panel__caja {
+      background: var(--blanco);
+      max-width: 420px;
+      width: 100%;
+      padding: 2.5rem 2rem;
+      border-radius: 10px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.08);
+      border: 1px solid var(--linea);
+    }
+    .panel__caja h1 {
+      font-size: 1.6rem;
+      color: var(--rojo);
+      margin-bottom: .4rem;
+      text-align: center;
+    }
+    .panel__caja .subtitulo {
+      text-align: center;
+      color: var(--texto-suave);
+      font-size: .95rem;
+      margin-bottom: 1.8rem;
+    }
+    .campo {
+      margin-bottom: 1.1rem;
+    }
+    .campo label {
+      display: block;
+      font-weight: 600;
+      font-size: .9rem;
+      margin-bottom: .35rem;
+    }
+    .campo input {
+      width: 100%;
+      padding: .7rem .9rem;
+      border: 1px solid var(--linea);
+      border-radius: 5px;
+      font: inherit;
+      transition: border-color .2s;
+    }
+    .campo input:focus {
+      outline: none;
+      border-color: var(--rojo);
+      box-shadow: 0 0 0 3px rgba(176, 30, 44, 0.12);
+    }
+    .panel__acciones {
+      margin-top: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: .8rem;
+    }
+    .panel__nota {
+      margin-top: 1.5rem;
+      font-size: .85rem;
+      color: var(--texto-suave);
+      text-align: center;
+      line-height: 1.5;
+    }
+    .volver {
+      display: inline-block;
+      margin-top: 1.2rem;
+      font-weight: 600;
+      color: var(--rojo);
+      text-decoration: none;
+    }
+    .volver:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <div class="accesos">
+    <div class="contenedor accesos__fila">
+      <span class="accesos__texto">Ingresar como</span>
+      <a class="boton boton--blanco" href="panel-padres.html">Panel de padres de familia</a>
+      <a class="boton boton--blanco" href="panel-personal.html">Panel de personal</a>
+    </div>
+  </div>
+
+  <header class="cabecera">
+    <div class="contenedor cabecera__fila">
+      <a class="marca" href="index.html">
+        <img src="logo.jpg" alt="Logo Terry &amp; Jim" class="marca__logo-img">
+        <span class="marca__nombre">Terry &amp; Jim<small>Unidad Educativa Particular</small></span>
+      </a>
+      <nav class="menu" aria-label="Principal">
+        <a href="index.html#inicio">Inicio</a>
+        <a href="index.html#galeria">Galería</a>
+        <a href="index.html#nosotros">Sobre nosotros</a>
+        <a href="index.html#direccion">Dirección</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="panel">
+    <div class="panel__caja">
+      <h1>Panel de Personal</h1>
+      <p class="subtitulo">Acceso para docentes y personal administrativo</p>
+
+      <form onsubmit="event.preventDefault(); alert('Esto es un prototipo. El acceso real se activará más adelante.');">
+        <div class="campo">
+          <label for="usuario">Usuario institucional</label>
+          <input type="text" id="usuario" name="usuario" placeholder="ej. docente@terryjim.edu.ec" required>
+        </div>
+        <div class="campo">
+          <label for="clave">Contraseña</label>
+          <input type="password" id="clave" name="clave" placeholder="••••••••" required>
+        </div>
+
+        <div class="panel__acciones">
+          <button type="submit" class="boton boton--rojo" style="width:100%; text-align:center;">Ingresar</button>
+        </div>
+      </form>
+
+      <p class="panel__nota">
+        Aquí el personal podrá registrar asistencia, calificaciones, planificaciones y comunicados internos.
+      </p>
+
+      <div style="text-align:center;">
+        <a class="volver" href="index.html">← Volver al sitio principal</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="pie__base">
+      <div class="contenedor">&copy; 2026 Unidad Educativa Particular Terry &amp; Jim</div>
+    </div>
+  </footer>
+
+</body>
+</html>

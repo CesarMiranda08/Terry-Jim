@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="only light">
+  <title>Unidad Educativa Particular Terry &amp; Jim</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Barra superior -->
+  <div class="accesos">
+    <div class="contenedor accesos__fila">
+      <span class="accesos__texto">Ingresar como</span>
+      <a class="boton boton--blanco" href="panel-padres.html">Panel de padres de familia</a>
+      <a class="boton boton--blanco" href="panel-personal.html">Panel de personal</a>
+    </div>
+  </div>
+
+  <!-- Cabecera -->
+  <header class="cabecera">
+    <div class="contenedor cabecera__fila">
+      <a class="marca" href="#inicio">
+        <img src="img/logo.jpg" alt="Logo Terry &amp; Jim" class="marca__logo-img">
+        <span class="marca__nombre">Terry &amp; Jim<small>Unidad Educativa Particular</small></span>
+      </a>
+      <nav class="menu" aria-label="Principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#galeria">Galería</a>
+        <a href="#nosotros">Sobre nosotros</a>
+        <a href="#direccion">Dirección</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Inicio -->
+    <section class="inicio" id="inicio">
+      <div class="contenedor inicio__rejilla">
+        <div class="inicio__texto">
+          <h1>Unidad Educativa Particular Terry &amp; Jim</h1>
+          <p>Formamos niños felices, creativos y preparados para el futuro a través de una educación inicial y básica de calidad, con valores y cariño.</p>
+          <a class="boton boton--rojo" href="#nosotros">Conocer la institución</a>
+        </div>
+        <figure class="foto foto--principal">
+          <img src="img/principal.jpg" alt="Niños de Terry &amp; Jim en actividades de aprendizaje">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Galeria -->
+    <section class="seccion" id="galeria">
+      <div class="contenedor">
+        <h2>Galería</h2>
+
+        <div class="carrusel" aria-roledescription="carrusel" aria-label="Galería de fotos">
+          <div class="carrusel__ventana">
+            <ul class="carrusel__pista">
+              <li class="diapositiva">
+                <img src="img/foto1.jpg" alt="Niños aprendiendo en el aula">
+              </li>
+              <li class="diapositiva">
+                <img src="img/foto2.jpg" alt="Actividades creativas">
+              </li>
+              <li class="diapositiva">
+                <img src="img/foto3.jpg" alt="Juego y aprendizaje al aire libre">
+              </li>
+              <li class="diapositiva">
+                <img src="img/foto4.jpg" alt="Momentos de lectura">
+              </li>
+            </ul>
+          </div>
+          <button class="carrusel__flecha carrusel__flecha--izq" type="button" aria-label="Foto anterior">&#8249;</button>
+          <button class="carrusel__flecha carrusel__flecha--der" type="button" aria-label="Foto siguiente">&#8250;</button>
+          <div class="carrusel__puntos" role="tablist" aria-label="Elegir foto"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre nosotros, mision y vision -->
+    <section class="seccion seccion--tenue" id="nosotros">
+      <div class="contenedor">
+        <h2>Sobre nosotros</h2>
+        <div class="bloque-texto">
+          <p>La Unidad Educativa Particular Terry &amp; Jim es una institución dedicada a la formación integral de niños y niñas en los niveles de Educación Inicial y Educación Básica. Trabajamos cada día para crear un ambiente seguro, afectuoso y estimulante donde los pequeños descubren el placer de aprender.</p>
+          <p>Nuestro equipo de docentes está comprometido con una pedagogía activa que respeta los ritmos individuales y fomenta la creatividad, la curiosidad y los valores humanos.</p>
+        </div>
+
+        <div class="par">
+          <article class="idea">
+            <h3>Misión</h3>
+            <p>Brindar una educación inicial y básica de excelencia, centrada en el desarrollo integral del niño, promoviendo valores, habilidades socioemocionales y el amor por el aprendizaje en un entorno familiar y seguro.</p>
+          </article>
+          <article class="idea">
+            <h3>Visión</h3>
+            <p>Ser reconocidos como una institución referente en la formación de niños felices, seguros de sí mismos y preparados para enfrentar los desafíos del futuro con creatividad, empatía y responsabilidad.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Direccion -->
+    <section class="seccion" id="direccion">
+      <div class="contenedor direccion">
+        <div>
+          <h2>Dirección</h2>
+          <p><strong>Unidad Educativa Particular Terry &amp; Jim</strong></p>
+          <p>Urbanización Hermano Miguel  <br>
+          Calle Limpio Pugo y Pérez Pareja Casa 1-30</p>
+          <p style="margin-top: 1rem;">
+            <strong>Teléfono:</strong> (02) 123-4567<br>
+            <strong>WhatsApp:</strong> 099 123 4567<br>
+            <strong>Correo:</strong> terry&jim@hotmail.com
+          </p>
+        </div>
+        <div class="foto foto--mapa">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d419.36108377020975!2d-78.57242893627833!3d-0.51447540436836!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91d5a9206cb2ca67%3A0xe43e8666b6cc2f6f!2sUNIDAD%20EDUCATIVA%20PARTICULAR%20%22TERRY%20%26%20JIM%22!5e0!3m2!1ses-419!2sec!4v1796255608435!5m2!1ses-419!2sec" 
+            width="100%" 
+            height="100%" 
+            style="border:0; min-height: 280px;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="strict-origin-when-cross-origin">
+          </iframe>
+        </div>
+    </section>
+  </main>
+
+  <!-- Pie de pagina -->
+  <footer class="pie">
+    <div class="contenedor pie__rejilla">
+      <div>
+        <h3>Terry &amp; Jim</h3>
+        <p>Unidad Educativa Particular<br>
+        Educación Inicial y Básica<br>
+        Formando el futuro con cariño</p>
+      </div>
+      <div>
+        <h3>Contacto</h3>
+        <p>Tel: (02) 123-4567<br>
+        WhatsApp: 099 123 4567<br>
+        terry&jim@hotmail.com</p>
+      </div>
+      <div>
+        <h3>Horario de atención</h3>
+        <p>Lunes a Viernes<br>
+        7:30 – 16:00<br>
+        Secretaría: 8:00 – 13:00</p>
+      </div>
+    </div>
+    <div class="pie__base">
+      <div class="contenedor">&copy; 2026 Unidad Educativa Particular Terry &amp; Jim. Todos los derechos reservados.</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var raiz = document.querySelector('.carrusel');
+      var pista = raiz.querySelector('.carrusel__pista');
+      var total = pista.children.length;
+      var puntos = raiz.querySelector('.carrusel__puntos');
+      var actual = 0, temporizador = null;
+      var reducir = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      for (var i = 0; i < total; i++) {
+        var p = document.createElement('button');
+        p.type = 'button';
+        p.setAttribute('aria-label', 'Ir a la foto ' + (i + 1));
+        p.dataset.i = i;
+        puntos.appendChild(p);
+      }
+
+      function ir(n) {
+        actual = (n + total) % total;
+        pista.style.transform = 'translateX(-' + (actual * 100) + '%)';
+        Array.prototype.forEach.call(puntos.children, function (b, k) {
+          b.classList.toggle('activo', k === actual);
+        });
+      }
+      function iniciar() { if (!reducir) { detener(); temporizador = setInterval(function () { ir(actual + 1); }, 5000); } }
+      function detener() { clearInterval(temporizador); }
+
+      raiz.querySelector('.carrusel__flecha--izq').addEventListener('click', function () { ir(actual - 1); iniciar(); });
+      raiz.querySelector('.carrusel__flecha--der').addEventListener('click', function () { ir(actual + 1); iniciar(); });
+      puntos.addEventListener('click', function (e) { if (e.target.dataset.i) { ir(+e.target.dataset.i); iniciar(); } });
+      raiz.addEventListener('mouseenter', detener);
+      raiz.addEventListener('mouseleave', iniciar);
+      raiz.addEventListener('focusin', detener);
+      raiz.addEventListener('focusout', iniciar);
+
+      ir(0); iniciar();
+    })();
+  </script>
+</body>
+</html>
