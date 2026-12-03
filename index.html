@@ -38,46 +38,25 @@
   </header>
 
   <main>
-    <!-- Inicio -->
+    <!-- Inicio (pantalla completa con foto de fondo) -->
     <section class="inicio" id="inicio">
-      <div class="contenedor inicio__rejilla">
-        <div class="inicio__texto">
-          <h1>Unidad Educativa Particular Terry &amp; Jim</h1>
-          <p>Formamos niños felices, creativos y preparados para el futuro a través de una educación inicial y básica de calidad, con valores y cariño.</p>
-          <a class="boton boton--rojo" href="#nosotros">Conocer la institución</a>
-        </div>
-        <figure class="foto foto--principal">
-          <img src="img/principal.jpg" alt="Niños de Terry &amp; Jim en actividades de aprendizaje">
-        </figure>
+      <div class="contenedor inicio__texto">
+        <h1>Unidad Educativa Particular Terry &amp; Jim</h1>
+        <p>Formamos niños felices, creativos y preparados para el futuro a través de una educación inicial y básica de calidad, con valores y cariño.</p>
+        <a class="boton boton--rojo" href="#nosotros">Conocer la institución</a>
       </div>
     </section>
 
-    <!-- Galeria -->
-    <section class="seccion" id="galeria">
-      <div class="contenedor">
+    <!-- Galeria (pantalla completa) -->
+    <section class="seccion galeria" id="galeria">
+      <div class="contenedor galeria__contenido">
         <h2>Galería</h2>
-
-        <div class="carrusel" aria-roledescription="carrusel" aria-label="Galería de fotos">
-          <div class="carrusel__ventana">
-            <ul class="carrusel__pista">
-              <li class="diapositiva">
-                <img src="img/foto1.jpg" alt="Niños aprendiendo en el aula">
-              </li>
-              <li class="diapositiva">
-                <img src="img/foto2.jpg" alt="Actividades creativas">
-              </li>
-              <li class="diapositiva">
-                <img src="img/foto3.jpg" alt="Juego y aprendizaje al aire libre">
-              </li>
-              <li class="diapositiva">
-                <img src="img/foto4.jpg" alt="Momentos de lectura">
-              </li>
-            </ul>
-          </div>
-          <button class="carrusel__flecha carrusel__flecha--izq" type="button" aria-label="Foto anterior">&#8249;</button>
-          <button class="carrusel__flecha carrusel__flecha--der" type="button" aria-label="Foto siguiente">&#8250;</button>
-          <div class="carrusel__puntos" role="tablist" aria-label="Elegir foto"></div>
-        </div>
+        <ul class="galeria__rejilla">
+          <li class="galeria__item galeria__item--1"><img src="img/foto1.jpg" alt="Niños aprendiendo en el aula" loading="lazy"></li>
+          <li class="galeria__item galeria__item--2"><img src="img/foto2.jpg" alt="Actividades creativas" loading="lazy"></li>
+          <li class="galeria__item galeria__item--3"><img src="img/foto3.jpg" alt="Juego y aprendizaje al aire libre" loading="lazy"></li>
+          <li class="galeria__item galeria__item--4"><img src="img/foto4.jpg" alt="Momentos de lectura" loading="lazy"></li>
+        </ul>
       </div>
     </section>
 
@@ -128,6 +107,7 @@
             referrerpolicy="strict-origin-when-cross-origin">
           </iframe>
         </div>
+      </div>
     </section>
   </main>
 
@@ -158,43 +138,5 @@
     </div>
   </footer>
 
-  <script>
-    (function () {
-      var raiz = document.querySelector('.carrusel');
-      var pista = raiz.querySelector('.carrusel__pista');
-      var total = pista.children.length;
-      var puntos = raiz.querySelector('.carrusel__puntos');
-      var actual = 0, temporizador = null;
-      var reducir = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-      for (var i = 0; i < total; i++) {
-        var p = document.createElement('button');
-        p.type = 'button';
-        p.setAttribute('aria-label', 'Ir a la foto ' + (i + 1));
-        p.dataset.i = i;
-        puntos.appendChild(p);
-      }
-
-      function ir(n) {
-        actual = (n + total) % total;
-        pista.style.transform = 'translateX(-' + (actual * 100) + '%)';
-        Array.prototype.forEach.call(puntos.children, function (b, k) {
-          b.classList.toggle('activo', k === actual);
-        });
-      }
-      function iniciar() { if (!reducir) { detener(); temporizador = setInterval(function () { ir(actual + 1); }, 5000); } }
-      function detener() { clearInterval(temporizador); }
-
-      raiz.querySelector('.carrusel__flecha--izq').addEventListener('click', function () { ir(actual - 1); iniciar(); });
-      raiz.querySelector('.carrusel__flecha--der').addEventListener('click', function () { ir(actual + 1); iniciar(); });
-      puntos.addEventListener('click', function (e) { if (e.target.dataset.i) { ir(+e.target.dataset.i); iniciar(); } });
-      raiz.addEventListener('mouseenter', detener);
-      raiz.addEventListener('mouseleave', iniciar);
-      raiz.addEventListener('focusin', detener);
-      raiz.addEventListener('focusout', iniciar);
-
-      ir(0); iniciar();
-    })();
-  </script>
 </body>
 </html>
